@@ -1,0 +1,215 @@
+{
+ "fetched": "2026-12-05T12:02:36.143Z",
+ "gairmet": {
+  "ok": true,
+  "total": 261,
+  "areas": 261,
+  "validTimes": [
+   "2026-12-05T09:00:00.000Z",
+   "2026-12-05T12:00:00.000Z",
+   "2026-12-05T15:00:00.000Z",
+   "2026-12-05T18:00:00.000Z",
+   "2026-12-05T21:00:00.000Z"
+  ],
+  "items": [
+   {
+    "hazard": "MT_OBSC",
+    "product": "SIERRA",
+    "validTime": "2026-12-05T09:00:00.000Z",
+    "forecastHour": 0,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "MTNS OBSC BY CLDS PCPN BR",
+    "tag": "1E"
+   },
+   {
+    "hazard": "IFR",
+    "product": "SIERRA",
+    "validTime": "2026-12-05T09:00:00.000Z",
+    "forecastHour": 0,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "CIG BLW 010 VIS BLW 3SM PCPN BR",
+    "tag": "2E"
+   },
+   {
+    "hazard": "MT_OBSC",
+    "product": "SIERRA",
+    "validTime": "2026-12-05T12:00:00.000Z",
+    "forecastHour": 3,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "MTNS OBSC BY CLDS PCPN BR",
+    "tag": "1E"
+   },
+   {
+    "hazard": "IFR",
+    "product": "SIERRA",
+    "validTime": "2026-12-05T12:00:00.000Z",
+    "forecastHour": 3,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "CIG BLW 010 VIS BLW 3SM PCPN BR FG",
+    "tag": "2E"
+   },
+   {
+    "hazard": "ICE",
+    "product": "ZULU",
+    "validTime": "2026-12-05T12:00:00.000Z",
+    "forecastHour": 3,
+    "base": "FZL",
+    "top": "190",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "ICE",
+    "tag": "4C"
+   },
+   {
+    "hazard": "IFR",
+    "product": "SIERRA",
+    "validTime": "2026-12-05T15:00:00.000Z",
+    "forecastHour": 6,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "CIG BLW 010 VIS BLW 3SM PCPN BR FG",
+    "tag": "2E"
+   },
+   {
+    "hazard": "ICE",
+    "product": "ZULU",
+    "validTime": "2026-12-05T15:00:00.000Z",
+    "forecastHour": 6,
+    "base": "FZL",
+    "top": "180",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "ICE",
+    "tag": "4C"
+   },
+   {
+    "hazard": "MT_OBSC",
+    "product": "SIERRA",
+    "validTime": "2026-12-05T15:00:00.000Z",
+    "forecastHour": 6,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "MTNS OBSC BY CLDS PCPN BR",
+    "tag": "1E"
+   },
+   {
+    "hazard": "TURB-HI",
+    "product": "TANGO",
+    "validTime": "2026-12-05T15:00:00.000Z",
+    "forecastHour": 6,
+    "base": "180",
+    "top": "340",
+    "level": null,
+    "severity": "MOD",
+    "due_to": null,
+    "tag": "6W"
+   },
+   {
+    "hazard": "MT_OBSC",
+    "product": "SIERRA",
+    "validTime": "2026-12-05T18:00:00.000Z",
+    "forecastHour": 9,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "MTNS OBSC BY CLDS PCPN BR",
+    "tag": "1E"
+   },
+   {
+    "hazard": "IFR",
+    "product": "SIERRA",
+    "validTime": "2026-12-05T18:00:00.000Z",
+    "forecastHour": 9,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "CIG BLW 010 VIS BLW 3SM PCPN BR FG",
+    "tag": "2E"
+   },
+   {
+    "hazard": "ICE",
+    "product": "ZULU",
+    "validTime": "2026-12-05T18:00:00.000Z",
+    "forecastHour": 9,
+    "base": "FZL",
+    "top": "180",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "ICE",
+    "tag": "4C"
+   },
+   {
+    "hazard": "IFR",
+    "product": "SIERRA",
+    "validTime": "2026-12-05T21:00:00.000Z",
+    "forecastHour": 12,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "CIG BLW 010 VIS BLW 3SM PCPN BR FG",
+    "tag": "2E"
+   },
+   {
+    "hazard": "MT_OBSC",
+    "product": "SIERRA",
+    "validTime": "2026-12-05T21:00:00.000Z",
+    "forecastHour": 12,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "MTNS OBSC BY CLDS PCPN BR",
+    "tag": "1E"
+   }
+  ]
+ },
+ "pirep": {
+  "ok": true,
+  "total": 2,
+  "items": [
+   {
+    "obsTime": 1796468580,
+    "distNm": 36,
+    "fltLvl": 370,
+    "fltLvlType": "OTHER",
+    "acType": "B763",
+    "tbInt1": "",
+    "tbInt2": "",
+    "tbBas1": null,
+    "tbTop1": null,
+    "rawOb": "DEN UA /OV DEN270030/TM 1103/FL370/TP B763/RM MTW +/-10KT ZDVWC"
+   },
+   {
+    "obsTime": 1796460900,
+    "distNm": 6,
+    "fltLvl": 80,
+    "fltLvlType": "OTHER",
+    "acType": "B763",
+    "tbInt1": "NEG",
+    "tbInt2": "",
+    "tbBas1": null,
+    "tbTop1": null,
+    "rawOb": "000 UBCO90 KWBC 050900 CO 050900 DEN UA /OV DEN/TM 0855/FL80/TP B763/TB NEG"
+   }
+  ]
+ }
+}
