@@ -1,0 +1,169 @@
+{
+ "fetched": "2026-12-06T16:19:01.709Z",
+ "gairmet": {
+  "ok": true,
+  "total": 157,
+  "areas": 157,
+  "validTimes": [
+   "2026-12-06T15:00:00.000Z",
+   "2026-12-06T18:00:00.000Z",
+   "2026-12-07T00:00:00.000Z",
+   "2026-12-07T03:00:00.000Z"
+  ],
+  "items": [
+   {
+    "hazard": "ICE",
+    "product": "ZULU",
+    "validTime": "2026-12-06T15:00:00.000Z",
+    "forecastHour": 0,
+    "base": "FZL",
+    "top": "170",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "ICE",
+    "tag": "3C"
+   },
+   {
+    "hazard": "MT_OBSC",
+    "product": "SIERRA",
+    "validTime": "2026-12-06T15:00:00.000Z",
+    "forecastHour": 0,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "MTNS OBSC BY CLDS PCPN BR",
+    "tag": "1E"
+   },
+   {
+    "hazard": "IFR",
+    "product": "SIERRA",
+    "validTime": "2026-12-06T15:00:00.000Z",
+    "forecastHour": 0,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "CIG BLW 010 VIS BLW 3SM PCPN BR FG",
+    "tag": "2E"
+   },
+   {
+    "hazard": "ICE",
+    "product": "ZULU",
+    "validTime": "2026-12-06T18:00:00.000Z",
+    "forecastHour": 3,
+    "base": "FZL",
+    "top": "170",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "ICE",
+    "tag": "3C"
+   },
+   {
+    "hazard": "MT_OBSC",
+    "product": "SIERRA",
+    "validTime": "2026-12-06T18:00:00.000Z",
+    "forecastHour": 3,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "MTNS OBSC BY CLDS PCPN BR",
+    "tag": "1E"
+   },
+   {
+    "hazard": "IFR",
+    "product": "SIERRA",
+    "validTime": "2026-12-06T18:00:00.000Z",
+    "forecastHour": 3,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "CIG BLW 010 VIS BLW 3SM PCPN BR FG",
+    "tag": "2E"
+   }
+  ],
+  "missing": [
+   "+6 h: 504 from https://aviationweather.gov/api/data/gairmet?format=json&fore=6"
+  ]
+ },
+ "pirep": {
+  "ok": true,
+  "total": 10,
+  "items": [
+   {
+    "obsTime": 1796573400,
+    "distNm": 26,
+    "fltLvl": 60,
+    "fltLvlType": "OTHER",
+    "acType": "E550",
+    "tbInt1": "",
+    "tbInt2": "",
+    "tbBas1": null,
+    "tbTop1": null,
+    "rawOb": "BJC UA /OV BJC120003/TM 1610/FL060/TP E550/SK OVC004/WX 3/4"
+   },
+   {
+    "obsTime": 1796572020,
+    "distNm": 22,
+    "fltLvl": 75,
+    "fltLvlType": "OTHER",
+    "acType": "GLF6",
+    "tbInt1": "",
+    "tbInt2": "",
+    "tbBas1": null,
+    "tbTop1": null,
+    "rawOb": "APA UA /OV APA170004/TM 1547/FL075/TP GLF6/SK OVC/WX 3/4/TA M06/IC DETECTED NOT OBSERVED VIA AIRCRAFT/RM ICING DETECTED 075 BASES 6200 BRAG RWY35R"
+   },
+   {
+    "obsTime": 1796571720,
+    "distNm": 6,
+    "fltLvl": 70,
+    "fltLvlType": "DURD",
+    "acType": "A20N",
+    "tbInt1": "",
+    "tbInt2": "",
+    "tbBas1": null,
+    "tbTop1": null,
+    "rawOb": "DEN UA /OV DEN/TM 1542/FL070/TP A20N/TA M06/IC LGT RIME/RM DURD RY35R DEN"
+   },
+   {
+    "obsTime": 1796567760,
+    "distNm": 6,
+    "fltLvl": 58,
+    "fltLvlType": "DURD",
+    "acType": "B738",
+    "tbInt1": "LGT",
+    "tbInt2": "",
+    "tbBas1": 58,
+    "tbTop1": 100,
+    "rawOb": "DEN UA /OV DEN/TM 1436/FL058/TP B738/SK OVCO58/TA M03/TB LGT CHOP BLO 100/IC LGT RIME/RM DURD RY34R DEN"
+   },
+   {
+    "obsTime": 1796564340,
+    "distNm": 38,
+    "fltLvl": 230,
+    "fltLvlType": "DURC",
+    "acType": "MUTLI",
+    "tbInt1": "LGT-MOD",
+    "tbInt2": "",
+    "tbBas1": 230,
+    "tbTop1": null,
+    "rawOb": "DEN UA /OV EMMYS/TM 1339/FL230/TP MUTLI/TB CONS LGT-MOD FL230--310/RM DURC ZDVWC-17"
+   },
+   {
+    "obsTime": 1796563440,
+    "distNm": 8,
+    "fltLvl": 60,
+    "fltLvlType": "DURD",
+    "acType": "B737",
+    "tbInt1": "",
+    "tbInt2": "",
+    "tbBas1": null,
+    "tbTop1": null,
+    "rawOb": "000 UBUS31 KWBC 061420 PRCUS DEN UA /OV DEN180006/TM 1324/FL060/TP B737/SK OVC060-TOPUNKN /RM DURD"
+   }
+  ]
+ }
+}
