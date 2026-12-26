@@ -1,0 +1,131 @@
+{
+ "fetched": "2026-12-26T11:32:52.061Z",
+ "gairmet": {
+  "ok": true,
+  "total": 222,
+  "areas": 222,
+  "validTimes": [
+   "2026-12-26T09:00:00.000Z",
+   "2026-12-26T12:00:00.000Z",
+   "2026-12-26T15:00:00.000Z",
+   "2026-12-26T18:00:00.000Z",
+   "2026-12-26T21:00:00.000Z"
+  ],
+  "items": [
+   {
+    "hazard": "TURB-LO",
+    "product": "TANGO",
+    "validTime": "2026-12-26T09:00:00.000Z",
+    "forecastHour": 0,
+    "base": "SFC",
+    "top": "180",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "MTN WAVE",
+    "tag": "4W"
+   },
+   {
+    "hazard": "TURB-HI",
+    "product": "TANGO",
+    "validTime": "2026-12-26T09:00:00.000Z",
+    "forecastHour": 0,
+    "base": "180",
+    "top": "390",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "MTN WAVE",
+    "tag": "1W"
+   },
+   {
+    "hazard": "TURB-LO",
+    "product": "TANGO",
+    "validTime": "2026-12-26T12:00:00.000Z",
+    "forecastHour": 3,
+    "base": "SFC",
+    "top": "180",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "MTN WAVE",
+    "tag": "4W"
+   },
+   {
+    "hazard": "TURB-HI",
+    "product": "TANGO",
+    "validTime": "2026-12-26T12:00:00.000Z",
+    "forecastHour": 3,
+    "base": "180",
+    "top": "450",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "MTN WAVE",
+    "tag": "1W"
+   },
+   {
+    "hazard": "TURB-HI",
+    "product": "TANGO",
+    "validTime": "2026-12-26T15:00:00.000Z",
+    "forecastHour": 6,
+    "base": "180",
+    "top": "450",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "MTN WAVE",
+    "tag": "1W"
+   },
+   {
+    "hazard": "TURB-LO",
+    "product": "TANGO",
+    "validTime": "2026-12-26T15:00:00.000Z",
+    "forecastHour": 6,
+    "base": "SFC",
+    "top": "180",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "MTN WAVE",
+    "tag": "4W"
+   },
+   {
+    "hazard": "TURB-HI",
+    "product": "TANGO",
+    "validTime": "2026-12-26T18:00:00.000Z",
+    "forecastHour": 9,
+    "base": "180",
+    "top": "450",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "MTN WAVE",
+    "tag": "1W"
+   },
+   {
+    "hazard": "TURB-LO",
+    "product": "TANGO",
+    "validTime": "2026-12-26T18:00:00.000Z",
+    "forecastHour": 9,
+    "base": "SFC",
+    "top": "180",
+    "level": null,
+    "severity": "MOD",
+    "due_to": "MTN WAVE",
+    "tag": "4W"
+   }
+  ]
+ },
+ "pirep": {
+  "ok": true,
+  "total": 2,
+  "items": [
+   {
+    "obsTime": 1798282080,
+    "distNm": 6,
+    "fltLvl": 70,
+    "fltLvlType": "DURD",
+    "acType": "A21N",
+    "tbInt1": "LGT-MOD",
+    "tbInt2": "",
+    "tbBas1": 70,
+    "tbTop1": 160,
+    "rawOb": "DEN UA /OV FINAL RWY 35L/TM 1048/FL070/TP A21N/TB LT TO MOD CHOP BLW 160"
+   }
+  ]
+ }
+}
