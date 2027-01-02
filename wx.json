@@ -1,0 +1,155 @@
+{
+ "fetched": "2027-01-02T14:30:48.676Z",
+ "gairmet": {
+  "ok": true,
+  "total": 196,
+  "areas": 196,
+  "validTimes": [
+   "2027-01-02T09:00:00.000Z",
+   "2027-01-02T12:00:00.000Z",
+   "2027-01-02T15:00:00.000Z",
+   "2027-01-02T18:00:00.000Z",
+   "2027-01-02T21:00:00.000Z"
+  ],
+  "items": [
+   {
+    "hazard": "TURB-LO",
+    "product": "TANGO",
+    "validTime": "2027-01-02T09:00:00.000Z",
+    "forecastHour": 0,
+    "base": "SFC",
+    "top": "180",
+    "level": null,
+    "severity": "MOD",
+    "due_to": null,
+    "tag": "2W"
+   },
+   {
+    "hazard": "TURB-LO",
+    "product": "TANGO",
+    "validTime": "2027-01-02T12:00:00.000Z",
+    "forecastHour": 3,
+    "base": "SFC",
+    "top": "180",
+    "level": null,
+    "severity": "MOD",
+    "due_to": null,
+    "tag": "2W"
+   },
+   {
+    "hazard": "LLWS",
+    "product": "TANGO",
+    "validTime": "2027-01-02T15:00:00.000Z",
+    "forecastHour": 6,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "AIR SPEED LOSS OR GAIN OF 20KTS OR MORE BELOW 2000 FT AGL",
+    "tag": "1W"
+   },
+   {
+    "hazard": "TURB-LO",
+    "product": "TANGO",
+    "validTime": "2027-01-02T15:00:00.000Z",
+    "forecastHour": 6,
+    "base": "SFC",
+    "top": "180",
+    "level": null,
+    "severity": "MOD",
+    "due_to": null,
+    "tag": "2W"
+   },
+   {
+    "hazard": "TURB-LO",
+    "product": "TANGO",
+    "validTime": "2027-01-02T18:00:00.000Z",
+    "forecastHour": 9,
+    "base": "SFC",
+    "top": "180",
+    "level": null,
+    "severity": "MOD",
+    "due_to": null,
+    "tag": "2W"
+   },
+   {
+    "hazard": "LLWS",
+    "product": "TANGO",
+    "validTime": "2027-01-02T18:00:00.000Z",
+    "forecastHour": 9,
+    "base": null,
+    "top": null,
+    "level": null,
+    "severity": null,
+    "due_to": "AIR SPEED LOSS OR GAIN OF 20KTS OR MORE BELOW 2000 FT AGL",
+    "tag": "1W"
+   },
+   {
+    "hazard": "TURB-LO",
+    "product": "TANGO",
+    "validTime": "2027-01-02T21:00:00.000Z",
+    "forecastHour": 12,
+    "base": "SFC",
+    "top": "180",
+    "level": null,
+    "severity": "MOD",
+    "due_to": null,
+    "tag": "2W"
+   }
+  ]
+ },
+ "pirep": {
+  "ok": true,
+  "total": 6,
+  "items": [
+   {
+    "obsTime": 1798899000,
+    "distNm": 34,
+    "fltLvl": 95,
+    "fltLvlType": "OTHER",
+    "acType": "C172",
+    "tbInt1": "",
+    "tbInt2": "",
+    "tbBas1": null,
+    "tbTop1": null,
+    "rawOb": "APA UA /OV 15 SW APA/TM 1410/FL095/TP C172/WV MOID TB 095/RM LLWS 15 KTS"
+   },
+   {
+    "obsTime": 1798898820,
+    "distNm": 6,
+    "fltLvl": 60,
+    "fltLvlType": "DURD",
+    "acType": "B38M",
+    "tbInt1": "",
+    "tbInt2": "",
+    "tbBas1": null,
+    "tbTop1": null,
+    "rawOb": "DEN UUA /OV DEN/TM 1407/FL060/TP B38M/RM LLWS +/- 10 KTS DURD RY17R DEN"
+   },
+   {
+    "obsTime": 1798898520,
+    "distNm": 6,
+    "fltLvl": 70,
+    "fltLvlType": "DURD",
+    "acType": "CRJ2",
+    "tbInt1": "NEG",
+    "tbInt2": "",
+    "tbBas1": 70,
+    "tbTop1": 100,
+    "rawOb": "DEN UA /OV DEN/TM 1402/FL070/TP CRJ2/TB NEG BLO 100/RM DURD RY16L DEN"
+   },
+   {
+    "obsTime": 1798891620,
+    "distNm": 6,
+    "fltLvl": 78,
+    "fltLvlType": "DURD",
+    "acType": "B772",
+    "tbInt1": "NEG",
+    "tbInt2": "",
+    "tbBas1": null,
+    "tbTop1": null,
+    "rawOb": "DEN UA /OV DEN/TM 1207/FL078/TP B772/TB NEG/RM DURD RY16R DEN"
+   }
+  ]
+ }
+}
